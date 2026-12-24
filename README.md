@@ -25,6 +25,16 @@
 - macOS 版尚未在 Mac 上編譯或執行過。
 - 寫入巨集會先清除滑鼠內原有的巨集。
 
+## 下載與使用（Windows）
+
+1. 到 [Releases](https://github.com/Acriz01/acer-omr225-mouse-driver/releases) 下載 `OMR225-Control-v版本號-Windows.zip`，解壓縮整個資料夾。
+2. 用 USB 線連接滑鼠。
+3. 執行 `OMR225-Control.exe`，旁邊的 `.exe.config` 要保留。
+
+需要 64 位元的 Windows 10 或 11，以及 .NET Framework 4.8。
+
+> **Windows 可能顯示藍色警告畫面**（Windows 已保護您的電腦）。這是因為程式沒有購買數位簽章，Windows 無法辨識發行者。請先確認檔案是從本倉庫的 Releases 頁面下載，再按「其他資訊」→「仍要執行」。如果不放心，可以依照下方說明自行從原始碼建置。
+
 ## 資料夾
 
 ```text

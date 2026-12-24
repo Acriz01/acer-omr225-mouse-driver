@@ -25,6 +25,16 @@ A replacement settings app for the Acer OMR225 mouse. It configures buttons, lig
 - The macOS version has not been compiled or run on a Mac.
 - Writing a macro first erases the macros already on the mouse.
 
+## Download and run (Windows)
+
+1. Download `OMR225-Control-v<version>-Windows.zip` from [Releases](https://github.com/Acriz01/acer-omr225-mouse-driver/releases) and extract the whole folder.
+2. Connect the mouse by USB cable.
+3. Run `OMR225-Control.exe`. Keep the `.exe.config` file beside it.
+
+Requires 64-bit Windows 10 or 11 with .NET Framework 4.8.
+
+> **Windows may show a blue "Windows protected your PC" screen.** The app has no paid code-signing certificate, so Windows cannot identify the publisher. Make sure the file came from this repository's Releases page, then choose **More info** → **Run anyway**. If you prefer, build it from source using the steps below.
+
 ## Layout
 
 ```text
