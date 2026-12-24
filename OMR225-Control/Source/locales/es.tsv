@@ -1,0 +1,250 @@
+尚未取得已核對的設定介面。請查看裝置資訊，再重新偵測。	No hay una interfaz de configuración verificada. Revisa Información del dispositivo y vuelve a buscar.
+發現多個設定介面，尚無足夠資料判定用途；未選用任一介面。	Se encontraron varias interfaces de configuración. No se pudo identificar la correcta.
+裝置回覆不符合已確認的 OMR225 狀態格式。	El dispositivo devolvió un informe de estado OMR225 inesperado.
+滑鼠已回覆：目前在線。	El ratón indica que está conectado.
+滑鼠已回覆：目前離線。	El ratón indica que está desconectado.
+尚未確認唯一的即時狀態介面，無法驗證硬體設定。	Se necesita una única interfaz de estado para verificar el dispositivo.
+尚未取得有效的滑鼠即時狀態。	No se recibió un estado válido del ratón.
+滑鼠回報：	El ratón indica: 
+ Hz · 電量 	 Hz · Batería 
+% · DPI 檔位 	% · Nivel de DPI 
+ · 充電中	 · Cargando
+請在單色常亮或呼吸模式指定 RGB 顏色。	Elige Luz fija o Respiración para establecer un color RGB.
+滑鼠目前離線。	El ratón está desconectado.
+已傳送燈效指令，顏色更新失敗。 	Efecto enviado. No se pudo actualizar el color. 
+滑鼠回報的燈效與選擇相符。顏色、亮度與速度請看實際燈光確認。	El ratón indica el efecto seleccionado. Comprueba las luces para confirmar el color, el brillo y la velocidad.
+燈效指令已傳送，請看滑鼠燈光確認結果。	Efecto enviado. Comprueba las luces del ratón.
+滑鼠回報的回報率已是 	El ratón ya indica 
+ Hz，無需修改。	 Hz. No hace falta cambiarlo.
+滑鼠未在線，未傳送設定。	El ratón está desconectado. No se enviaron los ajustes.
+已傳送設定，並由滑鼠狀態確認為 	Ajustes enviados. El ratón ahora indica 
+ Hz（未驗證斷電保存）。	 Hz. Aún no se ha comprobado si se conserva tras apagar el ratón.
+設定已傳送，但滑鼠仍回報 	Ajustes enviados, pero el ratón sigue indicando 
+ Hz；未確認套用成功。	 Hz. No se pudo confirmar el cambio.
+設定已傳送，但無法讀回驗證。請使用原軟體確認目前回報率。	Ajustes enviados. Comprueba la frecuencia de sondeo en la aplicación original.
+左鍵	Clic izquierdo
+右鍵	Clic derecho
+中鍵	Clic central
+前進鍵	Botón de avance
+後退鍵	Botón de retroceso
+前進	Avanzar
+後退	Retroceder
+DPI 循環	Alternar DPI
+來源設定已載入；尚未修改滑鼠。	Perfil de origen cargado. Se mantienen los ajustes del ratón.
+載入失敗：	No se pudo cargar: 
+尚未載入設定檔	No hay ningún perfil cargado
+  ·  有未匯出的變更	  ·  Cambios sin guardar
+  ·  檔案設定	  ·  Ajustes del perfil
+正在辨識 OMR225…	Buscando OMR225…
+未找到有線 OMR225	No se encontró un OMR225 conectado por cable
+OMR225 · 有線裝置已找到	OMR225 · Dispositivo conectado por cable
+接上 USB 資料線後重新偵測。	Conecta un cable USB de datos y vuelve a buscar.
+裝置身分已核對 · 04F3:026E	Identidad del dispositivo verificada · 04F3:026E
+04F3:026E · 系統尚未允許讀取 HID 資訊	04F3:026E · Acceso HID no disponible
+裝置偵測未完成	Búsqueda de dispositivos incompleta
+從你現有的設定開始	Empezar con un perfil existente
+匯入原軟體的 .psf 設定檔。編輯內容會另存為新檔，保留原始設定。	Importa un perfil .psf de la aplicación original. Guarda tus cambios en otro archivo para conservar el original.
+選擇設定檔	Elegir perfil
+按鍵配置	Botones
+選擇滑鼠上的按鍵，調整你的操作方式。	Selecciona un botón del ratón para editar su asignación.
+OMR225 斜視示意圖  ·  選擇編號以編輯	Vista del OMR225  ·  Selecciona un número para editar
+按鍵 	Botón 
+DPI− 的設定欄位尚待確認，目前只可查看按鍵位置。	La función de DPI− está pendiente de verificación. Puedes ver la ubicación del botón.
+匯入設定檔後，這裡會顯示目前指派。	Importa un perfil para ver la asignación actual.
+這個設定檔未提供此按鍵的設定。	Este perfil no contiene ajustes para este botón.
+目前設定：	Asignación actual: 
+指派動作	Asignar acción
+保留現有指派（	Conservar asignación actual (
+按鍵指派已修改；另存設定後可供原軟體載入。	Asignación editada. Exporta una copia para abrirla en la aplicación original.
+原有巨集與其他進階指派會保留。	Se conservan las macros y las demás asignaciones avanzadas.
+此頁編輯設定檔，尚未寫入滑鼠。	Aquí se edita el archivo de perfil. Para aplicar los cambios al ratón, carga el perfil en la aplicación original.
+指標與 DPI	Puntero y DPI
+管理原有 DPI 檔位與有線回報率。	Consulta los niveles de DPI y ajusta la frecuencia de sondeo por cable.
+回報率	Frecuencia de sondeo
+選擇更新頻率。套用到滑鼠與另存設定檔是兩個獨立操作。	Elige una frecuencia de sondeo. Aplícala al ratón o guárdala por separado en el perfil.
+回報率已更新到設定檔；尚未寫入滑鼠。	Frecuencia de sondeo actualizada en el perfil. Se mantienen los ajustes del ratón.
+套用回報率至滑鼠	Aplicar frecuencia de sondeo
+請先選擇回報率。	Elige primero una frecuencia de sondeo.
+未套用：	No se pudo aplicar: 
+DPI 檔位	Niveles de DPI
+目前保留來源檔的 DPI 數值。感測器的數值轉換仍在驗證，這版不提供猜測的 DPI 數字。	Se conservan los valores originales de DPI. La conversión numérica del sensor sigue en verificación.
+檔位 	Nivel 
+ · 啟用	 · Activado
+ · 停用	 · Desactivado
+燈光效果	Iluminación
+直接調整有線 OMR225 的燈效。	Ajusta las luces del OMR225 conectado por cable.
+滑鼠燈效	Iluminación del ratón
+選好效果、亮度和速度後，按套用。	Elige el efecto, el brillo y la velocidad. Después, aplica los cambios.
+混彩流光	Flujo multicolor
+呼吸	Respiración
+單色常亮	Luz fija
+霓虹	Neón
+跑馬	Serpiente
+混彩常亮	Luz fija multicolor
+七彩波浪	Ola arcoíris
+關閉	Apagado
+低	Bajo
+中	Medio
+高	Alto
+最高	Máximo
+慢	Lento
+快	Rápido
+燈色沿用目前 DPI 檔位的指示色。選取下方色格後，套用時會統一全部 DPI 檔位的顏色。	La iluminación usa el color del nivel de DPI actual. Elige una muestra y aplícala para dar el mismo color a todos los niveles.
+將所有 DPI 檔位的指示色改為同一顏色	Usar el mismo color de indicador en todos los niveles de DPI
+顏色 HEX	Color hexadecimal
+選取 	Seleccionar 
+原版選單提供此效果。內嵌韌體沒有對應動畫，部分韌體版本套用後可能不亮。	Este efecto aparece en el menú original. En algunas versiones del firmware las luces pueden quedar apagadas.
+效果	Efecto
+亮度	Brillo
+速度	Velocidad
+套用燈效至滑鼠	Aplicar iluminación al ratón
+請輸入六位數顏色碼，例如 #FF0000。	Introduce un color hexadecimal de seis dígitos, como #FF0000.
+套用燈效失敗。 	No se pudo aplicar la iluminación. 
+設定檔燈光區域 	Zona de iluminación del perfil 
+目前效果：	Efecto actual: 
+來源設定	Ajuste de origen
+啟用此區域燈光	Activar luces en esta zona
+燈光開關已修改到設定檔；其餘效果參數維持來源設定。	Iluminación de la zona actualizada en el perfil. Se conservan los demás ajustes del efecto.
+此設定檔沒有可辨識的燈光區域。	Este perfil no contiene zonas de iluminación reconocidas.
+巨集	Macros
+查看設定檔中的既有巨集，完整保留其動作資料。	Consulta las macros existentes y conserva sus acciones originales.
+未命名巨集	Macro sin nombre
+ 個宣告動作	 acciones registradas
+ · 含來源保留資料	 · Contiene datos de origen
+動作格式尚未完成驗證，因此此版提供檢視與隨設定檔匯出，暫不重編巨集。	Puedes consultar y exportar las acciones de macro con el perfil. La edición está pendiente de verificar el formato.
+設定檔	Perfiles
+編輯副本，保留你的原始設定。	Edita una copia para conservar los ajustes originales.
+設定檔名稱	Nombre del perfil
+設定檔名稱已修改。	Perfil renombrado.
+來源	Origen
+未儲存的新設定	Nuevo perfil sin guardar
+匯出會保留未知欄位、原始編碼及巨集資料；不會覆寫來源檔案。	La exportación conserva los campos desconocidos, la codificación original y los datos de macros en un archivo separado.
+重新載入來源（捨棄編輯）	Volver a cargar el original (descartar cambios)
+已重新載入來源設定。	Perfil de origen cargado de nuevo.
+裝置資訊	Información del dispositivo
+只辨識 OMR225；其他滑鼠不參與設定通訊。	Los comandos de configuración se envían al OMR225.
+OMR225 · USB 有線	OMR225 · USB por cable
+指定裝置 04F3:026E。羅技 G502 的識別碼不在允許清單內。	Dispositivo de destino 04F3:026E.
+讀取滑鼠連線狀態	Consultar estado de conexión
+無法讀取：	No se pudo leer: 
+讀取即時狀態	Consultar estado actual
+尚未取得即時狀態：	Estado actual no disponible: 
+尚未取得有線裝置。請確認已接上資料線，再按重新偵測。	No se encontró ningún dispositivo conectado por cable. Conecta un cable USB de datos y vuelve a buscar.
+HID 介面 	Interfaz HID 
+ · 集合 	 · Colección 
+已核對裝置身分	Identidad del dispositivo verificada
+路徑符合；尚未讀取裝置身分	Ruta del dispositivo identificada. Falta verificar su identidad.
+  ·  最大 Feature 	  ·  Informe de función máximo 
+Feature 報告：	Informes de función: 
+Input 報告：	Informes de entrada: 
+匯出診斷資料	Exportar diagnóstico
+文字檔|*.txt	Archivos de texto|*.txt
+已匯出裝置診斷資料（不含序號與完整裝置路徑）。	Diagnóstico exportado. Se excluyeron los números de serie y las rutas completas de los dispositivos.
+有尚未匯出的設定變更，確定捨棄嗎？	¿Descartar los cambios del perfil que no se han guardado?
+保留變更	Cambios sin guardar
+OMR225 設定檔|*.psf	Perfiles de OMR225|*.psf
+選擇原軟體匯出的設定檔	Elegir un perfil exportado por la aplicación original
+設定檔已載入，尚未修改滑鼠。	Perfil cargado. Se mantienen los ajustes del ratón.
+請至少保留一個左鍵指派，再匯出設定。	Conserva al menos una asignación de clic izquierdo antes de exportar.
+另存設定副本	Guardar copia del perfil
+已匯出設定副本；未將整份設定寫入滑鼠。	Copia del perfil exportada. Usa la aplicación original para aplicar el perfil completo.
+未儲存：	No se pudo guardar: 
+中鍵／主滾輪	Botón central / rueda de desplazamiento
+用法：OMR225-Control.exe [--profile file.psf] [--render-preview file.png]，或 --diagnose file.txt	Uso: OMR225-Control.exe [--profile file.psf] [--render-preview file.png] o --diagnose file.txt
+介面預覽 · 未執行裝置偵測	Vista previa de la interfaz · Búsqueda de dispositivos omitida
+畫面數值來自指定設定檔，不代表滑鼠目前狀態。	Los valores proceden del archivo de perfil seleccionado.
+裝置設定	Ajustes del dispositivo
+原生介面 · 本機設定	Interfaz nativa · Ajustes locales
+正在尋找裝置…	Buscando dispositivo…
+僅辨識指定型號	Solo dispositivos OMR225
+重新偵測	Volver a buscar
+匯入原軟體的 .psf 設定檔，即可編輯與另存。	Importa un perfil .psf de la aplicación original para editarlo y exportar una copia.
+匯入設定	Importar perfil
+另存設定	Exportar perfil
+未命名設定檔	Perfil sin título
+這不是支援的 OMR225 PSF 設定檔（缺少 [Setting]）。	Archivo PSF de OMR225 no compatible. Falta la sección [Setting].
+設定檔超過 4 MB，未載入。	El perfil supera los 4 MB.
+[Setting]\r\nProfileName=新設定檔\r\n	[Setting]\r\nProfileName=Nuevo perfil\r\n
+無效的設定鍵。	Clave de ajuste no válida.
+設定值不可包含換行或 NUL。	El valor de un ajuste no puede contener saltos de línea ni caracteres NUL.
+請另存新檔，保留來源設定檔作為備份。	Guarda una copia para conservar el perfil de origen como respaldo.
+語言	Idioma
+跟隨系統	Usar el idioma del sistema
+已儲存語言設定。重新開啟程式後套用。	Idioma guardado. Vuelve a abrir la aplicación para aplicarlo.
+無法儲存語言設定。	No se pudo guardar el idioma.
+新設定檔	Nuevo perfil
+新設定草稿。可直接選擇按鍵並另存設定檔。	Nuevo borrador. Elige un botón para editarlo y luego guarda un perfil.
+已更新草稿中的按鍵指派。	Asignación del botón actualizada en el borrador.
+向左捲動	Desplazar a la izquierda
+向右捲動	Desplazar a la derecha
+三連點	Triple clic
+切換燈效	Alternar iluminación
+停用	Desactivar
+套用會取代滑鼠的九項按鍵指派，包括原有的巨集綁定。左鍵須保留原功能。	Al aplicar el mapa se reemplazan las nueve asignaciones del ratón, incluidas las vinculadas a macros. Conserva el clic izquierdo en el botón izquierdo físico.
+套用按鍵配置至滑鼠	Aplicar mapa de botones
+請為九項按鍵選擇支援的動作，並將實體左鍵設為左鍵。	Elige una acción compatible para cada uno de los nueve controles y conserva el clic izquierdo en el botón izquierdo físico.
+滑鼠已回覆按鍵設定指令。請逐鍵確認實際行為。	El ratón confirmó la recepción del mapa de botones. Comprueba que cada botón funcione como esperas.
+已傳送按鍵配置，尚未取得滑鼠確認。	Mapa de botones enviado. Aún no hay confirmación del dispositivo.
+提高音量	Subir volumen
+降低音量	Bajar volumen
+靜音	Silenciar
+播放／暫停	Reproducir / pausar
+下一首	Pista siguiente
+上一首	Pista anterior
+停止播放	Detener reproducción
+複製（Ctrl+C）	Copiar (Ctrl+C)
+貼上（Ctrl+V）	Pegar (Ctrl+V)
+剪取工具（Win+Shift+S）	Herramienta Recortes (Win+Shift+S)
+選擇要開啟的軟體	Elegir una aplicación para abrir
+開啟軟體需保持本程式執行。重開後請重新選擇軟體。	Mantén OMR225 Control abierto para iniciar aplicaciones. Vuelve a elegir la aplicación después de reiniciar OMR225 Control.
+多步驟按鍵指派請使用巨集	Usar una macro para varias pulsaciones
+已設定軟體捷徑。套用按鍵配置後可從滑鼠啟動。	Acceso directo configurado. Aplica el mapa de botones para abrir la aplicación desde el ratón.
+錄入按鍵、調整順序與間隔，再另存設定檔或寫入滑鼠。	Captura pulsaciones, reordena los pasos y configura sus pausas. Guarda la macro en un perfil o escríbela en el ratón.
+巨集草稿格式有誤。原始資料已保留。	El formato del borrador de la macro no es válido. Se conservaron los datos originales.
+巨集步驟	Pasos de la macro
+每次錄入加入一個按鍵或組合鍵。選取步驟可調整順序、延遲或刪除。	Captura una tecla o combinación cada vez. Selecciona un paso para moverlo, cambiar su pausa o eliminarlo.
+已更新巨集草稿。可另存設定檔或寫入滑鼠。	Borrador de la macro actualizado. Guárdalo en un perfil o escríbelo en el ratón.
+步驟後延遲（0–4095 ms）	Pausa después del paso (0–4095 ms)
+每個巨集最多 24 個步驟。	Una macro puede contener hasta 24 pasos.
+更新所選步驟的延遲	Actualizar pausa del paso seleccionado
+上移	Subir
+下移	Bajar
+刪除所選步驟	Eliminar el paso seleccionado
+寫入板載巨集	Escribir macro en el ratón
+需以 USB 連接。寫入會清除滑鼠原有巨集，並套用目前草稿的九項按鍵指派。	Conecta el ratón por USB. La escritura borra las macros del ratón y aplica las nueve asignaciones de botones del borrador.
+寫入並指派巨集	Escribir y asignar macro
+請輸入 0 到 4095 毫秒的整數。	Introduce un número entero entre 0 y 4095 milisegundos.
+請先加入巨集步驟。	Añade primero un paso a la macro.
+板載巨集	Macro del ratón
+這會取代滑鼠內的巨集資料。已指向板載巨集的按鍵也會執行新巨集。確定繼續？	Esto reemplaza las macros guardadas en el ratón. Los botones que ya tengan asignada la macro ejecutarán la nueva. ¿Continuar?
+正在寫入巨集，請保持 USB 連線。	Escribiendo la macro. Mantén conectado el cable USB.
+滑鼠已回覆巨集與按鍵指令。請確認實際執行與斷電保存。	El ratón confirmó la recepción de los comandos de macro y botones. Comprueba la ejecución y que los ajustes se conserven al apagarlo.
+巨集寫入未獲完整確認。原有板載巨集可能已清除。	El ratón no confirmó toda la escritura. Es posible que las macros anteriores se hayan borrado.
+錄入鍵盤按鍵	Capturar pulsación
+請按下按鍵或組合鍵…	Pulsa una tecla o combinación…
+這個鍵目前無法錄入。	No se puede capturar esta tecla.
+A complete supported button map with the primary left click is required.	Asigna una acción compatible a los nueve botones y conserva el clic izquierdo en el botón izquierdo físico.
+Choose at least one step within the macro draft limit.	Añade al menos un paso a la macro. El borrador admite hasta 24 pasos.
+The macro contains an unsupported keyboard key.	La macro contiene una tecla no compatible.
+The macro exceeds 125 key and modifier events.	La macro supera los 125 eventos de teclas y modificadores.
+The macro draft exceeds the step limit.	El borrador de la macro supera el límite de pasos.
+The macro draft contains an empty step.	El borrador de la macro contiene un paso vacío.
+The profile's editable macro draft has an invalid format.	El borrador de la macro en el perfil tiene un formato no válido.
+The app window is not ready to register a shortcut.	La ventana de la aplicación aún no puede registrar un acceso directo.
+Choose a local .exe file.	Elige un archivo .exe local.
+Choose an existing local .exe file.	Elige un archivo .exe local que exista.
+Could not reserve Ctrl+Alt+Shift+F	No se pudo registrar Ctrl+Alt+Shift+F
+Could not start 	No se pudo iniciar 
+應用程式|*.exe	Aplicaciones|*.exe
+剪下（Ctrl+X）	Cortar (Ctrl+X)
+九鍵總覽	Ver los 9 botones
+滑鼠示意圖	Vista del ratón
+燈色預覽	Vista previa del color
+沿用 DPI 指示色	Usar el color del indicador de DPI
+按「錄入鍵盤按鍵」加入第一步。	Para añadir el primer paso, graba una pulsación.
+檔案未包含的按鍵已補上原廠預設：	Los botones ausentes del archivo usan los valores de fábrica: 
+巨集寫入中，完成後才能關閉視窗。	Escribiendo la macro. Podrá cerrar la ventana cuando termine.
+已載入上次套用到滑鼠的按鍵配置。	Se cargó la última asignación de botones aplicada al ratón.
+無法記住這次套用的按鍵配置。	No se pudo recordar la asignación de botones aplicada.
+按下與放開的次數會超過 125，請減少步驟或組合鍵。	Se superarían los 125 eventos de pulsar y soltar. Use menos pasos o teclas modificadoras.
+步驟 {0} / 24 · 按放次數 {1} / 125	Pasos {0} / 24 · Pulsar/soltar {1} / 125

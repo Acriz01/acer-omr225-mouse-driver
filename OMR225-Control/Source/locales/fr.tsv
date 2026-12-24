@@ -1,0 +1,250 @@
+尚未取得已核對的設定介面。請查看裝置資訊，再重新偵測。	Aucune interface de configuration vérifiée. Consultez les infos de l’appareil, puis relancez la détection.
+發現多個設定介面，尚無足夠資料判定用途；未選用任一介面。	Plusieurs interfaces de configuration ont été trouvées. Impossible de déterminer laquelle utiliser.
+裝置回覆不符合已確認的 OMR225 狀態格式。	L’appareil a renvoyé un rapport d’état OMR225 inattendu.
+滑鼠已回覆：目前在線。	La souris répond et indique qu’elle est en ligne.
+滑鼠已回覆：目前離線。	La souris répond et indique qu’elle est hors ligne.
+尚未確認唯一的即時狀態介面，無法驗證硬體設定。	La vérification des réglages matériels nécessite une interface d’état unique.
+尚未取得有效的滑鼠即時狀態。	Aucun état valide de la souris n’a été reçu.
+滑鼠回報：	État signalé par la souris : 
+ Hz · 電量 	 Hz · Batterie 
+% · DPI 檔位 	% · Niveau DPI 
+ · 充電中	 · En charge
+請在單色常亮或呼吸模式指定 RGB 顏色。	Choisissez Éclairage fixe ou Pulsation pour définir une couleur RVB.
+滑鼠目前離線。	La souris est hors ligne.
+已傳送燈效指令，顏色更新失敗。 	Commande d’éclairage envoyée. La couleur n’a pas pu être mise à jour. 
+滑鼠回報的燈效與選擇相符。顏色、亮度與速度請看實際燈光確認。	La souris indique l’effet sélectionné. Observez l’éclairage pour vérifier la couleur, la luminosité et la vitesse.
+燈效指令已傳送，請看滑鼠燈光確認結果。	Commande d’éclairage envoyée. Observez la souris pour vérifier le résultat.
+滑鼠回報的回報率已是 	La souris indique déjà une fréquence de 
+ Hz，無需修改。	 Hz. Aucun changement nécessaire.
+滑鼠未在線，未傳送設定。	La souris est hors ligne. Les réglages n’ont pas été envoyés.
+已傳送設定，並由滑鼠狀態確認為 	Réglages envoyés. La souris indique maintenant une fréquence de 
+ Hz（未驗證斷電保存）。	 Hz. La conservation après coupure de courant reste à vérifier.
+設定已傳送，但滑鼠仍回報 	Réglages envoyés, mais la souris indique toujours une fréquence de 
+ Hz；未確認套用成功。	 Hz. L’application des réglages n’a pas pu être confirmée.
+設定已傳送，但無法讀回驗證。請使用原軟體確認目前回報率。	Réglages envoyés. Vérifiez la fréquence d’interrogation dans l’application d’origine.
+左鍵	Clic gauche
+右鍵	Clic droit
+中鍵	Clic du milieu
+前進鍵	Bouton Suivant
+後退鍵	Bouton Précédent
+前進	Suivant
+後退	Précédent
+DPI 循環	Faire défiler les niveaux DPI
+來源設定已載入；尚未修改滑鼠。	Profil d’origine chargé. Les réglages de la souris sont inchangés.
+載入失敗：	Impossible de charger : 
+尚未載入設定檔	Aucun profil chargé
+  ·  有未匯出的變更	  ·  Modifications non enregistrées
+  ·  檔案設定	  ·  Réglages du profil
+正在辨識 OMR225…	Détection de l’OMR225…
+未找到有線 OMR225	Aucune OMR225 filaire détectée
+OMR225 · 有線裝置已找到	OMR225 · Appareil filaire détecté
+接上 USB 資料線後重新偵測。	Branchez un câble USB de données et relancez la détection.
+裝置身分已核對 · 04F3:026E	Identité de l’appareil vérifiée · 04F3:026E
+04F3:026E · 系統尚未允許讀取 HID 資訊	04F3:026E · Accès HID indisponible
+裝置偵測未完成	Détection de l’appareil incomplète
+從你現有的設定開始	Commencer avec un profil existant
+匯入原軟體的 .psf 設定檔。編輯內容會另存為新檔，保留原始設定。	Importez un profil .psf depuis l’application d’origine. Enregistrez vos modifications dans un fichier distinct pour conserver l’original.
+選擇設定檔	Choisir un profil
+按鍵配置	Boutons
+選擇滑鼠上的按鍵，調整你的操作方式。	Sélectionnez un bouton de la souris pour modifier son affectation.
+OMR225 斜視示意圖  ·  選擇編號以編輯	Vue de l’OMR225  ·  Sélectionnez un numéro à modifier
+按鍵 	Bouton 
+DPI− 的設定欄位尚待確認，目前只可查看按鍵位置。	Le réglage DPI− reste à vérifier. Vous pouvez consulter la position du bouton.
+匯入設定檔後，這裡會顯示目前指派。	Importez un profil pour afficher l’affectation actuelle.
+這個設定檔未提供此按鍵的設定。	Ce profil ne contient aucun réglage pour ce bouton.
+目前設定：	Affectation actuelle : 
+指派動作	Affecter une action
+保留現有指派（	Conserver l’affectation actuelle (
+按鍵指派已修改；另存設定後可供原軟體載入。	Affectation du bouton modifiée. Exportez une copie pour l’ouvrir dans l’application d’origine.
+原有巨集與其他進階指派會保留。	Les macros et les autres affectations avancées existantes sont conservées.
+此頁編輯設定檔，尚未寫入滑鼠。	Cette page modifie le fichier de profil. Pour appliquer ces réglages à la souris, chargez le profil dans l’application d’origine.
+指標與 DPI	Pointeur et DPI
+管理原有 DPI 檔位與有線回報率。	Consultez les niveaux DPI et réglez la fréquence d’interrogation en mode filaire.
+回報率	Fréquence d’interrogation
+選擇更新頻率。套用到滑鼠與另存設定檔是兩個獨立操作。	Choisissez une fréquence d’interrogation. Vous pouvez l’appliquer à la souris ou l’enregistrer dans le profil séparément.
+回報率已更新到設定檔；尚未寫入滑鼠。	Fréquence d’interrogation modifiée dans le profil. Les réglages de la souris sont inchangés.
+套用回報率至滑鼠	Appliquer la fréquence à la souris
+請先選擇回報率。	Choisissez d’abord une fréquence d’interrogation.
+未套用：	Impossible d’appliquer : 
+DPI 檔位	Niveaux DPI
+目前保留來源檔的 DPI 數值。感測器的數值轉換仍在驗證，這版不提供猜測的 DPI 數字。	Les valeurs DPI d’origine sont conservées. La conversion des valeurs du capteur est en cours de vérification.
+檔位 	Niveau 
+ · 啟用	 · Activé
+ · 停用	 · Désactivé
+燈光效果	Éclairage
+直接調整有線 OMR225 的燈效。	Réglez l’éclairage de votre OMR225 filaire.
+滑鼠燈效	Éclairage de la souris
+選好效果、亮度和速度後，按套用。	Choisissez l’effet, la luminosité et la vitesse, puis appliquez vos réglages.
+混彩流光	Défilement multicolore
+呼吸	Pulsation
+單色常亮	Éclairage fixe
+霓虹	Néon
+跑馬	Serpent
+混彩常亮	Éclairage multicolore fixe
+七彩波浪	Vague arc-en-ciel
+關閉	Éteint
+低	Faible
+中	Moyenne
+高	Élevée
+最高	Maximale
+慢	Lente
+快	Rapide
+燈色沿用目前 DPI 檔位的指示色。選取下方色格後，套用時會統一全部 DPI 檔位的顏色。	L’éclairage utilise la couleur du niveau DPI actif. Choisissez un échantillon et appliquez le réglage pour donner la même couleur à tous les niveaux DPI.
+將所有 DPI 檔位的指示色改為同一顏色	Utiliser la même couleur d’indicateur pour tous les niveaux DPI
+顏色 HEX	Couleur hexadécimale
+選取 	Sélectionner 
+原版選單提供此效果。內嵌韌體沒有對應動畫，部分韌體版本套用後可能不亮。	Cet effet figure dans le menu d’origine. Avec certaines versions du micrologiciel, l’éclairage peut rester éteint.
+效果	Effet
+亮度	Luminosité
+速度	Vitesse
+套用燈效至滑鼠	Appliquer l’éclairage à la souris
+請輸入六位數顏色碼，例如 #FF0000。	Saisissez un code hexadécimal à six chiffres, par exemple #FF0000.
+套用燈效失敗。 	Impossible d’appliquer l’éclairage. 
+設定檔燈光區域 	Zone d’éclairage du profil 
+目前效果：	Effet actuel : 
+來源設定	Réglage d’origine
+啟用此區域燈光	Activer l’éclairage de cette zone
+燈光開關已修改到設定檔；其餘效果參數維持來源設定。	Éclairage de la zone modifié dans le profil. Les autres réglages de l’effet sont conservés.
+此設定檔沒有可辨識的燈光區域。	Aucune zone d’éclairage reconnue dans ce profil.
+巨集	Macros
+查看設定檔中的既有巨集，完整保留其動作資料。	Consultez les macros existantes en conservant leurs actions d’origine.
+未命名巨集	Macro sans nom
+ 個宣告動作	 actions déclarées
+ · 含來源保留資料	 · Contient les données d’origine
+動作格式尚未完成驗證，因此此版提供檢視與隨設定檔匯出，暫不重編巨集。	Vous pouvez consulter les actions des macros et les exporter avec le profil. La modification sera disponible après vérification du format.
+設定檔	Profils
+編輯副本，保留你的原始設定。	Modifiez une copie pour conserver vos réglages d’origine.
+設定檔名稱	Nom du profil
+設定檔名稱已修改。	Profil renommé.
+來源	Source
+未儲存的新設定	Nouveau profil non enregistré
+匯出會保留未知欄位、原始編碼及巨集資料；不會覆寫來源檔案。	L’export conserve les champs inconnus, l’encodage d’origine et les données des macros dans un fichier distinct.
+重新載入來源（捨棄編輯）	Recharger la source (annuler les modifications)
+已重新載入來源設定。	Profil d’origine rechargé.
+裝置資訊	Infos sur l’appareil
+只辨識 OMR225；其他滑鼠不參與設定通訊。	Les commandes de configuration ciblent l’OMR225.
+OMR225 · USB 有線	OMR225 · USB filaire
+指定裝置 04F3:026E。羅技 G502 的識別碼不在允許清單內。	Appareil cible : 04F3:026E.
+讀取滑鼠連線狀態	Lire l’état de la connexion
+無法讀取：	Impossible de lire : 
+讀取即時狀態	Lire l’état actuel
+尚未取得即時狀態：	État actuel indisponible : 
+尚未取得有線裝置。請確認已接上資料線，再按重新偵測。	Aucun appareil filaire détecté. Branchez un câble USB de données et relancez la détection.
+HID 介面 	Interface HID 
+ · 集合 	 · Collection 
+已核對裝置身分	Identité de l’appareil vérifiée
+路徑符合；尚未讀取裝置身分	Le chemin de l’appareil correspond. L’identité reste à vérifier.
+  ·  最大 Feature 	  ·  Taille maximale du rapport Feature 
+Feature 報告：	Rapports Feature : 
+Input 報告：	Rapports d’entrée : 
+匯出診斷資料	Exporter les diagnostics
+文字檔|*.txt	Fichiers texte|*.txt
+已匯出裝置診斷資料（不含序號與完整裝置路徑）。	Diagnostics exportés. Les numéros de série et les chemins complets des appareils sont exclus.
+有尚未匯出的設定變更，確定捨棄嗎？	Annuler les modifications non enregistrées du profil ?
+保留變更	Modifications non enregistrées
+OMR225 設定檔|*.psf	Profils OMR225|*.psf
+選擇原軟體匯出的設定檔	Choisir un profil exporté par l’application d’origine
+設定檔已載入，尚未修改滑鼠。	Profil chargé. Les réglages de la souris sont inchangés.
+請至少保留一個左鍵指派，再匯出設定。	Conservez au moins une affectation de clic gauche avant l’export.
+另存設定副本	Enregistrer une copie du profil
+已匯出設定副本；未將整份設定寫入滑鼠。	Copie du profil exportée. Pour appliquer le profil complet, utilisez l’application d’origine.
+未儲存：	Impossible d’enregistrer : 
+中鍵／主滾輪	Bouton du milieu / molette
+用法：OMR225-Control.exe [--profile file.psf] [--render-preview file.png]，或 --diagnose file.txt	Utilisation : OMR225-Control.exe [--profile file.psf] [--render-preview file.png] ou --diagnose file.txt
+介面預覽 · 未執行裝置偵測	Aperçu de l’interface · Détection ignorée
+畫面數值來自指定設定檔，不代表滑鼠目前狀態。	Les valeurs proviennent du fichier de profil sélectionné.
+裝置設定	Réglages de l’appareil
+原生介面 · 本機設定	Interface native · Réglages locaux
+正在尋找裝置…	Recherche de l’appareil…
+僅辨識指定型號	Appareils OMR225 uniquement
+重新偵測	Relancer la détection
+匯入原軟體的 .psf 設定檔，即可編輯與另存。	Importez un profil .psf de l’application d’origine pour le modifier et en exporter une copie.
+匯入設定	Importer un profil
+另存設定	Exporter le profil
+未命名設定檔	Profil sans titre
+這不是支援的 OMR225 PSF 設定檔（缺少 [Setting]）。	Fichier PSF OMR225 non pris en charge. La section [Setting] est manquante.
+設定檔超過 4 MB，未載入。	Le profil dépasse 4 Mo.
+[Setting]\r\nProfileName=新設定檔\r\n	[Setting]\r\nProfileName=Nouveau profil\r\n
+無效的設定鍵。	Clé de réglage non valide.
+設定值不可包含換行或 NUL。	Une valeur de réglage ne peut contenir ni saut de ligne ni caractère NUL.
+請另存新檔，保留來源設定檔作為備份。	Enregistrez une copie pour conserver le profil d’origine en sauvegarde.
+語言	Langue
+跟隨系統	Langue du système
+已儲存語言設定。重新開啟程式後套用。	Langue enregistrée. Relancez l’application pour l’appliquer.
+無法儲存語言設定。	Impossible d’enregistrer la langue.
+新設定檔	Nouveau profil
+新設定草稿。可直接選擇按鍵並另存設定檔。	Nouveau brouillon. Sélectionnez un bouton, modifiez son affectation, puis enregistrez le profil.
+已更新草稿中的按鍵指派。	Affectation du bouton modifiée dans le brouillon.
+向左捲動	Défiler à gauche
+向右捲動	Défiler à droite
+三連點	Triple clic
+切換燈效	Changer d’effet d’éclairage
+停用	Désactiver
+套用會取代滑鼠的九項按鍵指派，包括原有的巨集綁定。左鍵須保留原功能。	L’application des réglages remplace les neuf affectations de la souris, y compris celles des macros. Le bouton gauche physique doit rester affecté au clic gauche.
+套用按鍵配置至滑鼠	Appliquer les affectations
+請為九項按鍵選擇支援的動作，並將實體左鍵設為左鍵。	Choisissez une action prise en charge pour les neuf commandes et conservez le clic gauche sur le bouton gauche physique.
+滑鼠已回覆按鍵設定指令。請逐鍵確認實際行為。	La souris a confirmé les affectations. Testez chaque bouton pour vérifier son comportement.
+已傳送按鍵配置，尚未取得滑鼠確認。	Affectations envoyées. Aucune confirmation de l’appareil.
+提高音量	Augmenter le volume
+降低音量	Baisser le volume
+靜音	Couper le son
+播放／暫停	Lecture / pause
+下一首	Piste suivante
+上一首	Piste précédente
+停止播放	Arrêter la lecture
+複製（Ctrl+C）	Copier (Ctrl+C)
+貼上（Ctrl+V）	Coller (Ctrl+V)
+剪取工具（Win+Shift+S）	Outil Capture d’écran (Win+Maj+S)
+選擇要開啟的軟體	Choisir une application à lancer
+開啟軟體需保持本程式執行。重開後請重新選擇軟體。	Laissez OMR225 Control ouvert pour lancer des applications. Sélectionnez à nouveau l’application après chaque redémarrage.
+多步驟按鍵指派請使用巨集	Utilisez une macro pour plusieurs frappes
+已設定軟體捷徑。套用按鍵配置後可從滑鼠啟動。	Raccourci d’application configuré. Appliquez les affectations pour lancer l’application depuis la souris.
+錄入按鍵、調整順序與間隔，再另存設定檔或寫入滑鼠。	Enregistrez des frappes, réorganisez les étapes et réglez leurs délais. Enregistrez le résultat dans un profil ou écrivez-le dans la souris.
+巨集草稿格式有誤。原始資料已保留。	Le brouillon de macro est dans un format non valide. Les données d’origine ont été conservées.
+巨集步驟	Étapes de la macro
+每次錄入加入一個按鍵或組合鍵。選取步驟可調整順序、延遲或刪除。	Enregistrez une touche ou un raccourci à la fois. Sélectionnez une étape pour la déplacer, modifier son délai ou la supprimer.
+已更新巨集草稿。可另存設定檔或寫入滑鼠。	Brouillon de macro mis à jour. Enregistrez-le dans un profil ou écrivez-le dans la souris.
+步驟後延遲（0–4095 ms）	Délai après l’étape (0–4095 ms)
+每個巨集最多 24 個步驟。	Une macro peut contenir jusqu’à 24 étapes.
+更新所選步驟的延遲	Modifier le délai
+上移	Monter
+下移	Descendre
+刪除所選步驟	Supprimer l’étape sélectionnée
+寫入板載巨集	Écrire une macro en mémoire
+需以 USB 連接。寫入會清除滑鼠原有巨集，並套用目前草稿的九項按鍵指派。	Branchez la souris par USB. L’écriture efface les macros existantes de la souris et applique les neuf affectations du brouillon.
+寫入並指派巨集	Écrire et affecter la macro
+請輸入 0 到 4095 毫秒的整數。	Saisissez un nombre entier de 0 à 4095 millisecondes.
+請先加入巨集步驟。	Ajoutez d’abord une étape à la macro.
+板載巨集	Macro en mémoire
+這會取代滑鼠內的巨集資料。已指向板載巨集的按鍵也會執行新巨集。確定繼續？	Cette opération remplace les macros enregistrées dans la souris. Les boutons affectés à la macro en mémoire exécuteront la nouvelle macro. Continuer ?
+正在寫入巨集，請保持 USB 連線。	Écriture de la macro en cours. Laissez le câble USB branché.
+滑鼠已回覆巨集與按鍵指令。請確認實際執行與斷電保存。	La souris a confirmé les commandes de macro et d’affectation. Vérifiez l’exécution et la conservation des réglages après une coupure de courant.
+巨集寫入未獲完整確認。原有板載巨集可能已清除。	La souris n’a pas confirmé la totalité de l’écriture. Les macros existantes en mémoire ont peut-être été effacées.
+錄入鍵盤按鍵	Enregistrer une frappe
+請按下按鍵或組合鍵…	Appuyez sur une touche ou un raccourci…
+這個鍵目前無法錄入。	Cette touche ne peut pas être enregistrée.
+A complete supported button map with the primary left click is required.	Définissez une action prise en charge pour les neuf boutons et conservez le clic gauche sur le bouton gauche physique.
+Choose at least one step within the macro draft limit.	Ajoutez au moins une étape à la macro. Le brouillon peut contenir jusqu’à 24 étapes.
+The macro contains an unsupported keyboard key.	La macro contient une touche non prise en charge.
+The macro exceeds 125 key and modifier events.	La macro dépasse la limite de 125 événements de touches et de modificateurs.
+The macro draft exceeds the step limit.	Le brouillon de macro dépasse la limite d’étapes.
+The macro draft contains an empty step.	Le brouillon de macro contient une étape vide.
+The profile's editable macro draft has an invalid format.	Le brouillon de macro du profil est dans un format non valide.
+The app window is not ready to register a shortcut.	La fenêtre de l’application ne peut pas encore enregistrer un raccourci.
+Choose a local .exe file.	Choisissez un fichier .exe local.
+Choose an existing local .exe file.	Choisissez un fichier .exe local existant.
+Could not reserve Ctrl+Alt+Shift+F	Impossible de réserver Ctrl+Alt+Shift+F
+Could not start 	Impossible de lancer 
+應用程式|*.exe	Applications|*.exe
+剪下（Ctrl+X）	Couper (Ctrl+X)
+九鍵總覽	Voir les 9 boutons
+滑鼠示意圖	Vue de la souris
+燈色預覽	Aperçu de la couleur
+沿用 DPI 指示色	Couleur du voyant DPI
+按「錄入鍵盤按鍵」加入第一步。	Enregistrez une frappe pour ajouter la première étape.
+檔案未包含的按鍵已補上原廠預設：	Les boutons absents du fichier utilisent les valeurs d’usine : 
+巨集寫入中，完成後才能關閉視窗。	Écriture de la macro en cours. Vous pourrez fermer la fenêtre une fois l’opération terminée.
+已載入上次套用到滑鼠的按鍵配置。	Dernière configuration des boutons appliquée à la souris chargée.
+無法記住這次套用的按鍵配置。	Impossible de mémoriser la configuration des boutons appliquée.
+按下與放開的次數會超過 125，請減少步驟或組合鍵。	La limite de 125 appuis et relâchements serait dépassée. Réduisez les étapes ou les touches de modification.
+步驟 {0} / 24 · 按放次數 {1} / 125	Étapes {0} / 24 · Appuis/relâchements {1} / 125

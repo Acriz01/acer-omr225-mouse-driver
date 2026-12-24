@@ -1,0 +1,23 @@
+# Build output
+dist/
+.build/
+.swiftpm/
+bin/
+obj/
+*.exe
+*.dll
+*.zip
+
+# Personal profiles and local files
+*.psf
+last-error.txt
+*.user
+*.suo
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Vendor software used for local reference only
+/acer_OMR225 PRO/
+/Application_Acer*/
+/rapoo/

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition="'$(Configuration)' == ''">Debug</Configuration>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>OMR225-Control</AssemblyName>
+    <RootNamespace>Omr225</RootNamespace>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>5</LangVersion>
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+    <AppConfig>app.config</AppConfig>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>src\Omr225.App\Omr225.ico</ApplicationIcon>
+    <StartupObject>Omr225.App.Program</StartupObject>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System"/><Reference Include="System.Core"/>
+    <Reference Include="System.Xaml"/><Reference Include="WindowsBase"/><Reference Include="System.Xml"/>
+    <Reference Include="PresentationCore"/><Reference Include="PresentationFramework"/>
+    <Compile Include="src\Omr225.Core\*.cs"/>
+    <Compile Include="src\Omr225.Windows\*.cs"/>
+    <Compile Include="src\Omr225.App\*.cs"/>
+    <EmbeddedResource Include="src\Omr225.App\Shell.xaml"><LogicalName>Omr225.Shell.xaml</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="src\Omr225.App\Omr225.ico"><LogicalName>Omr225.ico</LogicalName></EmbeddedResource>
+    <None Include="src\Omr225.App\AppMark.xaml"/>
+    <EmbeddedResource Include="locales\*.tsv"><LogicalName>Omr225.Locale.%(Filename)</LogicalName></EmbeddedResource>
+    <None Include="app.config"/>
+    <None Include="app.manifest"/>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets"/>
+</Project>

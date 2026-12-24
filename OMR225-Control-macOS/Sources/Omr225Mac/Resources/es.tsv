@@ -1,0 +1,66 @@
+滑鼠已回覆：目前在線。	El ratón indica que está conectado.
+滑鼠已回覆：目前離線。	El ratón indica que está desconectado.
+燈效指令已傳送，請看滑鼠燈光確認結果。	Efecto enviado. Comprueba las luces del ratón.
+左鍵	Clic izquierdo
+右鍵	Clic derecho
+中鍵	Clic central
+前進鍵	Botón de avance
+後退鍵	Botón de retroceso
+前進	Avanzar
+後退	Retroceder
+DPI 循環	Alternar DPI
+接上 USB 資料線後重新偵測。	Conecta un cable USB de datos y vuelve a buscar.
+按鍵配置	Botones
+指派動作	Asignar acción
+回報率	Frecuencia de sondeo
+套用回報率至滑鼠	Aplicar frecuencia de sondeo
+燈光效果	Iluminación
+混彩流光	Flujo multicolor
+呼吸	Respiración
+單色常亮	Luz fija
+霓虹	Neón
+跑馬	Serpiente
+混彩常亮	Luz fija multicolor
+七彩波浪	Ola arcoíris
+關閉	Apagado
+將所有 DPI 檔位的指示色改為同一顏色	Usar el mismo color de indicador en todos los niveles de DPI
+原版選單提供此效果。內嵌韌體沒有對應動畫，部分韌體版本套用後可能不亮。	Este efecto aparece en el menú original. En algunas versiones del firmware las luces pueden quedar apagadas.
+效果	Efecto
+亮度	Brillo
+速度	Velocidad
+套用燈效至滑鼠	Aplicar iluminación al ratón
+裝置資訊	Información del dispositivo
+只辨識 OMR225；其他滑鼠不參與設定通訊。	Los comandos de configuración se envían al OMR225.
+OMR225 · USB 有線	OMR225 · USB por cable
+讀取滑鼠連線狀態	Consultar estado de conexión
+語言	Idioma
+跟隨系統	Usar el idioma del sistema
+向左捲動	Desplazar a la izquierda
+向右捲動	Desplazar a la derecha
+三連點	Triple clic
+切換燈效	Alternar iluminación
+停用	Desactivar
+套用會取代滑鼠的九項按鍵指派，包括原有的巨集綁定。左鍵須保留原功能。	Al aplicar el mapa se reemplazan las nueve asignaciones del ratón, incluidas las vinculadas a macros. Conserva el clic izquierdo en el botón izquierdo físico.
+套用按鍵配置至滑鼠	Aplicar mapa de botones
+請為九項按鍵選擇支援的動作，並將實體左鍵設為左鍵。	Elige una acción compatible para cada uno de los nueve controles y conserva el clic izquierdo en el botón izquierdo físico.
+滑鼠已回覆按鍵設定指令。請逐鍵確認實際行為。	El ratón confirmó la recepción del mapa de botones. Comprueba que cada botón funcione como esperas.
+提高音量	Subir volumen
+降低音量	Bajar volumen
+靜音	Silenciar
+播放／暫停	Reproducir / pausar
+下一首	Pista siguiente
+上一首	Pista anterior
+停止播放	Detener reproducción
+取消	Cancelar
+顏色	Color
+剪下（⌘X）	Cortar (⌘X)
+複製（⌘C）	Copiar (⌘C)
+貼上（⌘V）	Pegar (⌘V)
+截圖（⌘⇧5）	Captura de pantalla (⌘⇧5)
+不支援此燈效。	Efecto de iluminación no compatible.
+亮度與速度必須介於 1 至 15。	El brillo y la velocidad deben estar entre 1 y 15.
+支援的回報率為 125、250、500 和 1000 Hz。	Las tasas de sondeo admitidas son 125, 250, 500 y 1000 Hz.
+滑鼠已回覆設定指令。請確認實際效果。	El ratón respondió al comando de configuración. Comprueba su funcionamiento.
+無法轉換所選顏色。	No se pudo convertir el color seleccionado.
+正在與滑鼠通訊…	Comunicando con el ratón…
+滑鼠通訊結果未確認。	No se pudo confirmar el resultado de la comunicación con el ratón.

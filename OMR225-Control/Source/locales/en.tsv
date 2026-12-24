@@ -1,0 +1,250 @@
+尚未取得已核對的設定介面。請查看裝置資訊，再重新偵測。	No verified configuration interface is available. Check Device Info and scan again.
+發現多個設定介面，尚無足夠資料判定用途；未選用任一介面。	Multiple configuration interfaces found. The app could not identify the correct one.
+裝置回覆不符合已確認的 OMR225 狀態格式。	The device returned an unexpected OMR225 status report.
+滑鼠已回覆：目前在線。	Mouse reports online.
+滑鼠已回覆：目前離線。	Mouse reports offline.
+尚未確認唯一的即時狀態介面，無法驗證硬體設定。	Hardware verification requires a unique status interface.
+尚未取得有效的滑鼠即時狀態。	No valid live mouse status received.
+滑鼠回報：	Mouse reports: 
+ Hz · 電量 	 Hz · Battery 
+% · DPI 檔位 	% · DPI slot 
+ · 充電中	 · Charging
+請在單色常亮或呼吸模式指定 RGB 顏色。	Choose Steady or Breathing to set an RGB color.
+滑鼠目前離線。	The mouse is offline.
+已傳送燈效指令，顏色更新失敗。 	Effect command sent. Color update failed. 
+滑鼠回報的燈效與選擇相符。顏色、亮度與速度請看實際燈光確認。	The mouse reports the selected effect. Check its lights to confirm color, brightness, and speed.
+燈效指令已傳送，請看滑鼠燈光確認結果。	Effect command sent. Check the mouse lights to confirm.
+滑鼠回報的回報率已是 	The mouse already reports 
+ Hz，無需修改。	 Hz. No update needed.
+滑鼠未在線，未傳送設定。	The mouse is offline. Settings were not sent.
+已傳送設定，並由滑鼠狀態確認為 	Settings sent. The mouse now reports 
+ Hz（未驗證斷電保存）。	 Hz. Retention after power loss is unverified.
+設定已傳送，但滑鼠仍回報 	Settings sent, but the mouse still reports 
+ Hz；未確認套用成功。	 Hz. The update could not be confirmed.
+設定已傳送，但無法讀回驗證。請使用原軟體確認目前回報率。	Settings sent. Use the original app to verify the polling rate.
+左鍵	Left click
+右鍵	Right click
+中鍵	Middle click
+前進鍵	Forward button
+後退鍵	Back button
+前進	Forward
+後退	Back
+DPI 循環	Cycle DPI
+來源設定已載入；尚未修改滑鼠。	Source profile loaded. Mouse settings are unchanged.
+載入失敗：	Could not load: 
+尚未載入設定檔	No profile loaded
+  ·  有未匯出的變更	  ·  Unsaved changes
+  ·  檔案設定	  ·  Profile settings
+正在辨識 OMR225…	Detecting OMR225…
+未找到有線 OMR225	Wired OMR225 not found
+OMR225 · 有線裝置已找到	OMR225 · Wired device found
+接上 USB 資料線後重新偵測。	Connect a USB data cable and scan again.
+裝置身分已核對 · 04F3:026E	Device identity verified · 04F3:026E
+04F3:026E · 系統尚未允許讀取 HID 資訊	04F3:026E · HID access is unavailable
+裝置偵測未完成	Device scan incomplete
+從你現有的設定開始	Start with an existing profile
+匯入原軟體的 .psf 設定檔。編輯內容會另存為新檔，保留原始設定。	Import a .psf profile from the original app. Save your edits as a separate file to preserve the original.
+選擇設定檔	Choose profile
+按鍵配置	Buttons
+選擇滑鼠上的按鍵，調整你的操作方式。	Select a mouse button to edit its assignment.
+OMR225 斜視示意圖  ·  選擇編號以編輯	OMR225 overview  ·  Select a number to edit
+按鍵 	Button 
+DPI− 的設定欄位尚待確認，目前只可查看按鍵位置。	The DPI− setting is unverified. You can view the button's position.
+匯入設定檔後，這裡會顯示目前指派。	Import a profile to view the current assignment.
+這個設定檔未提供此按鍵的設定。	This profile has no setting for this button.
+目前設定：	Current assignment: 
+指派動作	Assign action
+保留現有指派（	Keep current assignment (
+按鍵指派已修改；另存設定後可供原軟體載入。	Button assignment edited. Export a copy to open it in the original app.
+原有巨集與其他進階指派會保留。	Existing macros and other advanced assignments are preserved.
+此頁編輯設定檔，尚未寫入滑鼠。	This page edits the profile file. To change the mouse, load the profile in the original app.
+指標與 DPI	Pointer & DPI
+管理原有 DPI 檔位與有線回報率。	View DPI slots and set the wired polling rate.
+回報率	Polling rate
+選擇更新頻率。套用到滑鼠與另存設定檔是兩個獨立操作。	Choose a polling rate. Apply it to the mouse or save it to the profile separately.
+回報率已更新到設定檔；尚未寫入滑鼠。	Polling rate updated in the profile. Mouse settings are unchanged.
+套用回報率至滑鼠	Apply polling rate to mouse
+請先選擇回報率。	Choose a polling rate first.
+未套用：	Could not apply: 
+DPI 檔位	DPI slots
+目前保留來源檔的 DPI 數值。感測器的數值轉換仍在驗證，這版不提供猜測的 DPI 數字。	Original DPI values are preserved. The sensor's numeric conversion is still under verification.
+檔位 	Slot 
+ · 啟用	 · Enabled
+ · 停用	 · Disabled
+燈光效果	Lighting
+直接調整有線 OMR225 的燈效。	Adjust the lights on your wired OMR225.
+滑鼠燈效	Mouse lighting
+選好效果、亮度和速度後，按套用。	Choose the effect, brightness, and speed, then apply.
+混彩流光	Colorful Streaming
+呼吸	Breathing
+單色常亮	Steady
+霓虹	Neon
+跑馬	Snake
+混彩常亮	Colorful Steady
+七彩波浪	Rainbow Wave
+關閉	Off
+低	Low
+中	Medium
+高	High
+最高	Maximum
+慢	Slow
+快	Fast
+燈色沿用目前 DPI 檔位的指示色。選取下方色格後，套用時會統一全部 DPI 檔位的顏色。	Lighting uses the current DPI slot color. Pick a swatch and apply to give all DPI slots the same color.
+將所有 DPI 檔位的指示色改為同一顏色	Set the same indicator color for all DPI slots
+顏色 HEX	Hex color
+選取 	Select 
+原版選單提供此效果。內嵌韌體沒有對應動畫，部分韌體版本套用後可能不亮。	This effect appears in the original menu. It may leave the lights off on some firmware versions.
+效果	Effect
+亮度	Brightness
+速度	Speed
+套用燈效至滑鼠	Apply lighting to mouse
+請輸入六位數顏色碼，例如 #FF0000。	Enter a six-digit hex color such as #FF0000.
+套用燈效失敗。 	Could not apply lighting. 
+設定檔燈光區域 	Profile lighting zone 
+目前效果：	Current effect: 
+來源設定	Source setting
+啟用此區域燈光	Enable lights in this zone
+燈光開關已修改到設定檔；其餘效果參數維持來源設定。	Zone lighting updated in the profile. Other effect settings are preserved.
+此設定檔沒有可辨識的燈光區域。	This profile has no recognized lighting zones.
+巨集	Macros
+查看設定檔中的既有巨集，完整保留其動作資料。	View existing macros and preserve their original actions.
+未命名巨集	Unnamed macro
+ 個宣告動作	 declared actions
+ · 含來源保留資料	 · Contains source data
+動作格式尚未完成驗證，因此此版提供檢視與隨設定檔匯出，暫不重編巨集。	Macro actions can be viewed and exported with the profile. Editing awaits format verification.
+設定檔	Profiles
+編輯副本，保留你的原始設定。	Edit a copy to keep your original settings.
+設定檔名稱	Profile name
+設定檔名稱已修改。	Profile renamed.
+來源	Source
+未儲存的新設定	New unsaved profile
+匯出會保留未知欄位、原始編碼及巨集資料；不會覆寫來源檔案。	Export preserves unknown fields, the original encoding, and macro data. It saves to a separate file.
+重新載入來源（捨棄編輯）	Reload source (discard edits)
+已重新載入來源設定。	Source profile reloaded.
+裝置資訊	Device Info
+只辨識 OMR225；其他滑鼠不參與設定通訊。	Configuration commands target the OMR225.
+OMR225 · USB 有線	OMR225 · Wired USB
+指定裝置 04F3:026E。羅技 G502 的識別碼不在允許清單內。	Target device 04F3:026E.
+讀取滑鼠連線狀態	Read connection status
+無法讀取：	Could not read: 
+讀取即時狀態	Read live status
+尚未取得即時狀態：	Live status unavailable: 
+尚未取得有線裝置。請確認已接上資料線，再按重新偵測。	No wired device found. Connect a USB data cable and scan again.
+HID 介面 	HID interface 
+ · 集合 	 · Collection 
+已核對裝置身分	Device identity verified
+路徑符合；尚未讀取裝置身分	Device path matched. Identity verification pending.
+  ·  最大 Feature 	  ·  Maximum feature report 
+Feature 報告：	Feature reports: 
+Input 報告：	Input reports: 
+匯出診斷資料	Export diagnostics
+文字檔|*.txt	Text files|*.txt
+已匯出裝置診斷資料（不含序號與完整裝置路徑）。	Diagnostics exported. Serial numbers and full device paths are excluded.
+有尚未匯出的設定變更，確定捨棄嗎？	Discard your unsaved profile changes?
+保留變更	Unsaved changes
+OMR225 設定檔|*.psf	OMR225 profiles|*.psf
+選擇原軟體匯出的設定檔	Choose a profile exported by the original app
+設定檔已載入，尚未修改滑鼠。	Profile loaded. Mouse settings are unchanged.
+請至少保留一個左鍵指派，再匯出設定。	Keep at least one left-click assignment before exporting.
+另存設定副本	Save a profile copy
+已匯出設定副本；未將整份設定寫入滑鼠。	Profile copy exported. To apply the full profile, use the original app.
+未儲存：	Could not save: 
+中鍵／主滾輪	Middle button / scroll wheel
+用法：OMR225-Control.exe [--profile file.psf] [--render-preview file.png]，或 --diagnose file.txt	Usage: OMR225-Control.exe [--profile file.psf] [--render-preview file.png] or --diagnose file.txt
+介面預覽 · 未執行裝置偵測	Interface preview · Device scan skipped
+畫面數值來自指定設定檔，不代表滑鼠目前狀態。	Values are from the selected profile file.
+裝置設定	Device settings
+原生介面 · 本機設定	Native interface · Local settings
+正在尋找裝置…	Scanning for device…
+僅辨識指定型號	OMR225 devices only
+重新偵測	Scan again
+匯入原軟體的 .psf 設定檔，即可編輯與另存。	Import a .psf profile from the original app to edit and export a copy.
+匯入設定	Import profile
+另存設定	Export profile
+未命名設定檔	Untitled profile
+這不是支援的 OMR225 PSF 設定檔（缺少 [Setting]）。	Unsupported OMR225 PSF file. The [Setting] section is missing.
+設定檔超過 4 MB，未載入。	The profile exceeds 4 MB.
+[Setting]\r\nProfileName=新設定檔\r\n	[Setting]\r\nProfileName=New profile\r\n
+無效的設定鍵。	Invalid setting key.
+設定值不可包含換行或 NUL。	A setting value cannot contain a line break or NUL.
+請另存新檔，保留來源設定檔作為備份。	Save a copy to keep the source profile as a backup.
+語言	Language
+跟隨系統	Follow system
+已儲存語言設定。重新開啟程式後套用。	Language saved. Reopen the app to apply it.
+無法儲存語言設定。	Could not save the language.
+新設定檔	New profile
+新設定草稿。可直接選擇按鍵並另存設定檔。	New draft. Choose a button to edit it, then save a profile.
+已更新草稿中的按鍵指派。	Button assignment updated in the draft.
+向左捲動	Scroll left
+向右捲動	Scroll right
+三連點	Triple click
+切換燈效	Cycle lighting
+停用	Disable
+套用會取代滑鼠的九項按鍵指派，包括原有的巨集綁定。左鍵須保留原功能。	Applying replaces all nine mouse assignments, including existing macro bindings. The physical left button must stay assigned to left click.
+套用按鍵配置至滑鼠	Apply button map
+請為九項按鍵選擇支援的動作，並將實體左鍵設為左鍵。	Choose a supported action for all nine controls and keep left click on the physical left button.
+滑鼠已回覆按鍵設定指令。請逐鍵確認實際行為。	The mouse acknowledged the button map. Check each button to confirm its behavior.
+已傳送按鍵配置，尚未取得滑鼠確認。	Button map sent. Device confirmation is unavailable.
+提高音量	Volume up
+降低音量	Volume down
+靜音	Mute
+播放／暫停	Play / pause
+下一首	Next track
+上一首	Previous track
+停止播放	Stop playback
+複製（Ctrl+C）	Copy (Ctrl+C)
+貼上（Ctrl+V）	Paste (Ctrl+V)
+剪取工具（Win+Shift+S）	Snipping Tool (Win+Shift+S)
+選擇要開啟的軟體	Choose an app to launch
+開啟軟體需保持本程式執行。重開後請重新選擇軟體。	Keep OMR225 Control running to launch apps. Choose the app again after restarting.
+多步驟按鍵指派請使用巨集	Use a macro for multiple keystrokes
+已設定軟體捷徑。套用按鍵配置後可從滑鼠啟動。	App shortcut set. Apply the button map to launch it from the mouse.
+錄入按鍵、調整順序與間隔，再另存設定檔或寫入滑鼠。	Capture keystrokes, reorder steps, and set delays. Save to a profile or write to the mouse.
+巨集草稿格式有誤。原始資料已保留。	The macro draft has an invalid format. Original data was preserved.
+巨集步驟	Macro steps
+每次錄入加入一個按鍵或組合鍵。選取步驟可調整順序、延遲或刪除。	Capture one key or shortcut at a time. Select a step to reorder it, change its delay, or remove it.
+已更新巨集草稿。可另存設定檔或寫入滑鼠。	Macro draft updated. Save to a profile or write to the mouse.
+步驟後延遲（0–4095 ms）	Delay after step (0–4095 ms)
+每個巨集最多 24 個步驟。	A macro can contain up to 24 steps.
+更新所選步驟的延遲	Update selected delay
+上移	Move up
+下移	Move down
+刪除所選步驟	Remove selected step
+寫入板載巨集	Write onboard macro
+需以 USB 連接。寫入會清除滑鼠原有巨集，並套用目前草稿的九項按鍵指派。	Connect via USB. Writing clears existing mouse macros and applies all nine button assignments from the draft.
+寫入並指派巨集	Write and assign macro
+請輸入 0 到 4095 毫秒的整數。	Enter a whole number from 0 to 4095 milliseconds.
+請先加入巨集步驟。	Add a macro step first.
+板載巨集	Onboard macro
+這會取代滑鼠內的巨集資料。已指向板載巨集的按鍵也會執行新巨集。確定繼續？	This replaces the macros stored on the mouse. Buttons assigned to the onboard macro will run the new macro. Continue?
+正在寫入巨集，請保持 USB 連線。	Writing macro. Keep the USB cable connected.
+滑鼠已回覆巨集與按鍵指令。請確認實際執行與斷電保存。	The mouse acknowledged the macro and button commands. Check playback and verify that the settings persist after power loss.
+巨集寫入未獲完整確認。原有板載巨集可能已清除。	The mouse did not fully acknowledge the write. Existing onboard macros may have been cleared.
+錄入鍵盤按鍵	Capture keystroke
+請按下按鍵或組合鍵…	Press a key or shortcut…
+這個鍵目前無法錄入。	This key cannot be captured.
+A complete supported button map with the primary left click is required.	Set a supported action for all nine buttons and keep left click on the physical left button.
+Choose at least one step within the macro draft limit.	Add at least one macro step. The draft can contain up to 24 steps.
+The macro contains an unsupported keyboard key.	The macro contains an unsupported key.
+The macro exceeds 125 key and modifier events.	The macro exceeds 125 key and modifier events.
+The macro draft exceeds the step limit.	The macro draft exceeds the step limit.
+The macro draft contains an empty step.	The macro draft contains an empty step.
+The profile's editable macro draft has an invalid format.	The macro draft in the profile has an invalid format.
+The app window is not ready to register a shortcut.	The app window is not ready to register a shortcut.
+Choose a local .exe file.	Choose a local .exe file.
+Choose an existing local .exe file.	Choose an existing local .exe file.
+Could not reserve Ctrl+Alt+Shift+F	Could not reserve Ctrl+Alt+Shift+F
+Could not start 	Could not start 
+應用程式|*.exe	Applications|*.exe
+剪下（Ctrl+X）	Cut (Ctrl+X)
+九鍵總覽	All 9 buttons
+滑鼠示意圖	Mouse view
+燈色預覽	Color preview
+沿用 DPI 指示色	Use DPI indicator color
+按「錄入鍵盤按鍵」加入第一步。	Select “Capture keystroke” to add the first step.
+檔案未包含的按鍵已補上原廠預設：	Factory defaults fill the buttons missing from this file: 
+巨集寫入中，完成後才能關閉視窗。	Writing the macro. You can close the window when it finishes.
+已載入上次套用到滑鼠的按鍵配置。	Loaded the button map last applied to the mouse.
+無法記住這次套用的按鍵配置。	Could not remember the applied button map.
+按下與放開的次數會超過 125，請減少步驟或組合鍵。	This would exceed 125 press and release events. Use fewer steps or modifier keys.
+步驟 {0} / 24 · 按放次數 {1} / 125	Steps {0} / 24 · Press/release events {1} / 125

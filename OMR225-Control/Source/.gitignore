@@ -1,0 +1,9 @@
+dist/
+.build/
+bin/
+obj/
+*.user
+*.suo
+last-error.txt
+*.psf
+!tests/fixtures/*.psf

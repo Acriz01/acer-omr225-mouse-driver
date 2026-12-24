@@ -1,0 +1,66 @@
+滑鼠已回覆：目前在線。	Mouse reports online.
+滑鼠已回覆：目前離線。	Mouse reports offline.
+燈效指令已傳送，請看滑鼠燈光確認結果。	Effect command sent. Check the mouse lights to confirm.
+左鍵	Left click
+右鍵	Right click
+中鍵	Middle click
+前進鍵	Forward button
+後退鍵	Back button
+前進	Forward
+後退	Back
+DPI 循環	Cycle DPI
+接上 USB 資料線後重新偵測。	Connect a USB data cable and scan again.
+按鍵配置	Buttons
+指派動作	Assign action
+回報率	Polling rate
+套用回報率至滑鼠	Apply polling rate to mouse
+燈光效果	Lighting
+混彩流光	Colorful Streaming
+呼吸	Breathing
+單色常亮	Steady
+霓虹	Neon
+跑馬	Snake
+混彩常亮	Colorful Steady
+七彩波浪	Rainbow Wave
+關閉	Off
+將所有 DPI 檔位的指示色改為同一顏色	Set the same indicator color for all DPI slots
+原版選單提供此效果。內嵌韌體沒有對應動畫，部分韌體版本套用後可能不亮。	This effect appears in the original menu. It may leave the lights off on some firmware versions.
+效果	Effect
+亮度	Brightness
+速度	Speed
+套用燈效至滑鼠	Apply lighting to mouse
+裝置資訊	Device Info
+只辨識 OMR225；其他滑鼠不參與設定通訊。	Configuration commands target the OMR225.
+OMR225 · USB 有線	OMR225 · Wired USB
+讀取滑鼠連線狀態	Read connection status
+語言	Language
+跟隨系統	Follow system
+向左捲動	Scroll left
+向右捲動	Scroll right
+三連點	Triple click
+切換燈效	Cycle lighting
+停用	Disable
+套用會取代滑鼠的九項按鍵指派，包括原有的巨集綁定。左鍵須保留原功能。	Applying replaces all nine mouse assignments, including existing macro bindings. The physical left button must stay assigned to left click.
+套用按鍵配置至滑鼠	Apply button map
+請為九項按鍵選擇支援的動作，並將實體左鍵設為左鍵。	Choose a supported action for all nine controls and keep left click on the physical left button.
+滑鼠已回覆按鍵設定指令。請逐鍵確認實際行為。	The mouse acknowledged the button map. Check each button to confirm its behavior.
+提高音量	Volume up
+降低音量	Volume down
+靜音	Mute
+播放／暫停	Play / pause
+下一首	Next track
+上一首	Previous track
+停止播放	Stop playback
+取消	Cancel
+顏色	Color
+剪下（⌘X）	Cut (⌘X)
+複製（⌘C）	Copy (⌘C)
+貼上（⌘V）	Paste (⌘V)
+截圖（⌘⇧5）	Screenshot (⌘⇧5)
+不支援此燈效。	Unsupported lighting effect.
+亮度與速度必須介於 1 至 15。	Brightness and speed must be between 1 and 15.
+支援的回報率為 125、250、500 和 1000 Hz。	Supported polling rates are 125, 250, 500, and 1000 Hz.
+滑鼠已回覆設定指令。請確認實際效果。	The mouse acknowledged the settings command. Check its actual behavior.
+無法轉換所選顏色。	Could not convert the selected color.
+正在與滑鼠通訊…	Communicating with the mouse…
+滑鼠通訊結果未確認。	Mouse communication result is unconfirmed.

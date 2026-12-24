@@ -1,0 +1,66 @@
+滑鼠已回覆：目前在線。	La souris répond et indique qu’elle est en ligne.
+滑鼠已回覆：目前離線。	La souris répond et indique qu’elle est hors ligne.
+燈效指令已傳送，請看滑鼠燈光確認結果。	Commande d’éclairage envoyée. Observez la souris pour vérifier le résultat.
+左鍵	Clic gauche
+右鍵	Clic droit
+中鍵	Clic du milieu
+前進鍵	Bouton Suivant
+後退鍵	Bouton Précédent
+前進	Suivant
+後退	Précédent
+DPI 循環	Faire défiler les niveaux DPI
+接上 USB 資料線後重新偵測。	Branchez un câble USB de données et relancez la détection.
+按鍵配置	Boutons
+指派動作	Affecter une action
+回報率	Fréquence d’interrogation
+套用回報率至滑鼠	Appliquer la fréquence à la souris
+燈光效果	Éclairage
+混彩流光	Défilement multicolore
+呼吸	Pulsation
+單色常亮	Éclairage fixe
+霓虹	Néon
+跑馬	Serpent
+混彩常亮	Éclairage multicolore fixe
+七彩波浪	Vague arc-en-ciel
+關閉	Éteint
+將所有 DPI 檔位的指示色改為同一顏色	Utiliser la même couleur d’indicateur pour tous les niveaux DPI
+原版選單提供此效果。內嵌韌體沒有對應動畫，部分韌體版本套用後可能不亮。	Cet effet figure dans le menu d’origine. Avec certaines versions du micrologiciel, l’éclairage peut rester éteint.
+效果	Effet
+亮度	Luminosité
+速度	Vitesse
+套用燈效至滑鼠	Appliquer l’éclairage à la souris
+裝置資訊	Infos sur l’appareil
+只辨識 OMR225；其他滑鼠不參與設定通訊。	Les commandes de configuration ciblent l’OMR225.
+OMR225 · USB 有線	OMR225 · USB filaire
+讀取滑鼠連線狀態	Lire l’état de la connexion
+語言	Langue
+跟隨系統	Langue du système
+向左捲動	Défiler à gauche
+向右捲動	Défiler à droite
+三連點	Triple clic
+切換燈效	Changer d’effet d’éclairage
+停用	Désactiver
+套用會取代滑鼠的九項按鍵指派，包括原有的巨集綁定。左鍵須保留原功能。	L’application des réglages remplace les neuf affectations de la souris, y compris celles des macros. Le bouton gauche physique doit rester affecté au clic gauche.
+套用按鍵配置至滑鼠	Appliquer les affectations
+請為九項按鍵選擇支援的動作，並將實體左鍵設為左鍵。	Choisissez une action prise en charge pour les neuf commandes et conservez le clic gauche sur le bouton gauche physique.
+滑鼠已回覆按鍵設定指令。請逐鍵確認實際行為。	La souris a confirmé les affectations. Testez chaque bouton pour vérifier son comportement.
+提高音量	Augmenter le volume
+降低音量	Baisser le volume
+靜音	Couper le son
+播放／暫停	Lecture / pause
+下一首	Piste suivante
+上一首	Piste précédente
+停止播放	Arrêter la lecture
+取消	Annuler
+顏色	Couleur
+剪下（⌘X）	Couper (⌘X)
+複製（⌘C）	Copier (⌘C)
+貼上（⌘V）	Coller (⌘V)
+截圖（⌘⇧5）	Capture d’écran (⌘⇧5)
+不支援此燈效。	Cet effet d’éclairage n’est pas pris en charge.
+亮度與速度必須介於 1 至 15。	La luminosité et la vitesse doivent être comprises entre 1 et 15.
+支援的回報率為 125、250、500 和 1000 Hz。	Les fréquences d’interrogation prises en charge sont 125, 250, 500 et 1 000 Hz.
+滑鼠已回覆設定指令。請確認實際效果。	La souris a confirmé la commande de réglage. Vérifiez son comportement.
+無法轉換所選顏色。	Impossible de convertir la couleur sélectionnée.
+正在與滑鼠通訊…	Communication avec la souris…
+滑鼠通訊結果未確認。	Le résultat de la communication avec la souris n’a pas été confirmé.
